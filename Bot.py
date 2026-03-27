@@ -13,7 +13,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ReplyKe
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, CallbackQueryHandler, filters, ContextTypes
 
 # ⚠️ ضع التوكن الخاص بك هنا
-BOT_TOKEN = "8755499480:AAEDyWcByN9tHtW2PECMV2PJ804VIR8bm0U"
+BOT_TOKEN = "8755499480:AAHorRvlTMEyCI3BdWFZ-UWTatY1A-QfD70"
 
 os.makedirs("downloads", exist_ok=True)
 
